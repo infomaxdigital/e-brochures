@@ -1,0 +1,8 @@
+[04-Dec-2025 11:30:18 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/PHPMailer/OAuth.php on line 36
+[05-Dec-2025 09:45:08 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'PHPMailer\PHPMailer\OAuthTokenProvider' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/PHPMailer/OAuth.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/PHPMailer/OAuth.php on line 36

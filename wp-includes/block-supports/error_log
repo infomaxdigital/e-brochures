@@ -1,0 +1,212 @@
+[03-Dec-2025 03:29:08 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/generated-classname.php on line 66
+[03-Dec-2025 03:29:08 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/shadow.php on line 79
+[03-Dec-2025 03:29:08 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/elements.php on line 263
+[03-Dec-2025 03:29:08 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/dimensions.php on line 164
+[03-Dec-2025 03:29:08 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/layout.php:980
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/layout.php on line 980
+[03-Dec-2025 03:29:08 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/duotone.php on line 36
+[03-Dec-2025 03:29:08 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/position.php on line 145
+[03-Dec-2025 03:29:09 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/colors.php on line 138
+[03-Dec-2025 03:29:09 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/background.php:111
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/background.php on line 111
+[03-Dec-2025 03:29:09 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/spacing.php on line 83
+[03-Dec-2025 03:29:09 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/settings.php on line 151
+[03-Dec-2025 03:29:09 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/custom-classname.php on line 59
+[03-Dec-2025 03:29:09 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/block-style-variations.php on line 251
+[03-Dec-2025 03:29:09 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/typography.php:684
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/typography.php on line 684
+[03-Dec-2025 03:29:09 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/align.php on line 59
+[03-Dec-2025 03:29:09 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/border.php on line 170
+[03-Dec-2025 03:29:10 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/aria-label.php on line 64
+[04-Dec-2025 11:28:30 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/duotone.php on line 36
+[04-Dec-2025 11:28:30 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/custom-classname.php on line 59
+[04-Dec-2025 11:28:30 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/spacing.php on line 83
+[04-Dec-2025 11:28:31 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/align.php on line 59
+[04-Dec-2025 11:28:31 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/colors.php on line 138
+[04-Dec-2025 11:28:31 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/shadow.php on line 79
+[04-Dec-2025 11:28:32 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/block-visibility.php on line 33
+[04-Dec-2025 11:28:32 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/dimensions.php on line 164
+[04-Dec-2025 11:28:32 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/block-style-variations.php on line 251
+[04-Dec-2025 11:28:33 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/aria-label.php on line 64
+[04-Dec-2025 11:28:33 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/elements.php on line 263
+[04-Dec-2025 11:28:33 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/settings.php on line 151
+[04-Dec-2025 11:28:34 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/generated-classname.php on line 66
+[04-Dec-2025 11:28:34 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/typography.php on line 703
+[04-Dec-2025 11:28:34 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/layout.php on line 981
+[04-Dec-2025 11:28:35 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/border.php on line 170
+[04-Dec-2025 11:28:35 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/background.php on line 108
+[04-Dec-2025 11:28:35 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/position.php on line 145
+[05-Dec-2025 09:45:19 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/block-visibility.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/block-visibility.php on line 33
+[05-Dec-2025 09:45:19 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/spacing.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/spacing.php on line 83
+[05-Dec-2025 09:45:19 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/colors.php:138
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/colors.php on line 138
+[05-Dec-2025 09:45:19 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/settings.php:151
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/settings.php on line 151
+[05-Dec-2025 09:45:20 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/layout.php:981
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/layout.php on line 981
+[05-Dec-2025 09:45:20 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/background.php:108
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/background.php on line 108
+[05-Dec-2025 09:45:20 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/dimensions.php:164
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/dimensions.php on line 164
+[05-Dec-2025 09:45:20 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/custom-classname.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/custom-classname.php on line 59
+[05-Dec-2025 09:45:20 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/typography.php:703
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/typography.php on line 703
+[05-Dec-2025 09:45:20 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/aria-label.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/aria-label.php on line 64
+[05-Dec-2025 09:45:21 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/duotone.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/duotone.php on line 36
+[05-Dec-2025 09:45:21 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/block-style-variations.php:251
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/block-style-variations.php on line 251
+[05-Dec-2025 09:45:21 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/shadow.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/shadow.php on line 79
+[05-Dec-2025 09:45:21 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/border.php:170
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/border.php on line 170
+[05-Dec-2025 09:45:21 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/position.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/position.php on line 145
+[05-Dec-2025 09:45:21 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/elements.php:263
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/elements.php on line 263
+[05-Dec-2025 09:45:22 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/align.php:59
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/align.php on line 59
+[05-Dec-2025 09:45:22 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/generated-classname.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-supports/generated-classname.php on line 66

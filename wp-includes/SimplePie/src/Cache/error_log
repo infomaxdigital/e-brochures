@@ -1,0 +1,108 @@
+[03-Dec-2025 03:29:54 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'SimplePie\Cache\DB' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/MySQL.php:60
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/MySQL.php on line 60
+[03-Dec-2025 03:29:55 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\DataCache' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/BaseDataCache.php:56
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/BaseDataCache.php on line 56
+[03-Dec-2025 03:29:55 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Memcache.php:63
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Memcache.php on line 63
+[03-Dec-2025 03:29:55 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Memcached.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Memcached.php on line 64
+[03-Dec-2025 03:29:55 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\DataCache' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Psr16.php:57
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Psr16.php on line 57
+[03-Dec-2025 03:29:55 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/DB.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/DB.php on line 54
+[03-Dec-2025 03:29:55 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Redis.php:63
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Redis.php on line 63
+[03-Dec-2025 03:29:55 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/File.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/File.php on line 54
+[03-Dec-2025 03:29:56 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\NameFilter' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/CallableNameFilter.php:52
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/CallableNameFilter.php on line 52
+[04-Dec-2025 11:28:59 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\DataCache' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/BaseDataCache.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/BaseDataCache.php on line 17
+[04-Dec-2025 11:28:59 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Memcached.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Memcached.php on line 25
+[04-Dec-2025 11:28:59 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/File.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/File.php on line 15
+[04-Dec-2025 11:29:00 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/DB.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/DB.php on line 17
+[04-Dec-2025 11:29:00 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\DataCache' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Psr16.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Psr16.php on line 19
+[04-Dec-2025 11:29:01 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\NameFilter' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/CallableNameFilter.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/CallableNameFilter.php on line 13
+[04-Dec-2025 11:29:01 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Memcache.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Memcache.php on line 24
+[04-Dec-2025 11:29:01 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'SimplePie\Cache\DB' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/MySQL.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/MySQL.php on line 21
+[04-Dec-2025 11:29:02 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Redis.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Redis.php on line 25
+[05-Dec-2025 09:46:17 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/File.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/File.php on line 15
+[05-Dec-2025 09:46:17 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Redis.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Redis.php on line 25
+[05-Dec-2025 09:46:18 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'SimplePie\Cache\DB' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/MySQL.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/MySQL.php on line 21
+[05-Dec-2025 09:46:18 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Memcached.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Memcached.php on line 25
+[05-Dec-2025 09:46:18 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\DataCache' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/BaseDataCache.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/BaseDataCache.php on line 17
+[05-Dec-2025 09:46:18 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Memcache.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Memcache.php on line 24
+[05-Dec-2025 09:46:18 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\NameFilter' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/CallableNameFilter.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/CallableNameFilter.php on line 13
+[05-Dec-2025 09:46:18 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\DataCache' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Psr16.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/Psr16.php on line 19
+[05-Dec-2025 09:46:19 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'SimplePie\Cache\Base' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/DB.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/src/Cache/DB.php on line 17

@@ -1,0 +1,24 @@
+[03-Dec-2025 03:29:06 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_ChaCha20_Ctx' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/sodium_compat/src/Core/ChaCha20/IetfCtx.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/sodium_compat/src/Core/ChaCha20/IetfCtx.php on line 10
+[03-Dec-2025 03:29:06 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/sodium_compat/src/Core/ChaCha20/Ctx.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/sodium_compat/src/Core/ChaCha20/Ctx.php on line 10
+[04-Dec-2025 11:28:18 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/sodium_compat/src/Core/ChaCha20/Ctx.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/sodium_compat/src/Core/ChaCha20/Ctx.php on line 10
+[04-Dec-2025 11:28:18 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_ChaCha20_Ctx' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/sodium_compat/src/Core/ChaCha20/IetfCtx.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/sodium_compat/src/Core/ChaCha20/IetfCtx.php on line 10
+[05-Dec-2025 09:44:33 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/sodium_compat/src/Core/ChaCha20/Ctx.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/sodium_compat/src/Core/ChaCha20/Ctx.php on line 10
+[05-Dec-2025 09:44:33 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_ChaCha20_Ctx' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/sodium_compat/src/Core/ChaCha20/IetfCtx.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/sodium_compat/src/Core/ChaCha20/IetfCtx.php on line 10

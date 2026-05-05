@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Bounding_box" data-name="Bounding box" d="M0,0H24V24H0Z" fill="#d9d9d9" style="mix-blend-mode: normal;isolation: isolate"/>
+    </clipPath>
+  </defs>
+  <g id="arrow_outward" clip-path="url(#clip-path)" style="mix-blend-mode: normal;isolation: isolate">
+    <path id="arrow_outward-2" data-name="arrow_outward" d="M0,11.6,9.6,2H1V0H13V12H11V3.4L1.4,13Z" transform="translate(5 5)" fill="#fff" style="mix-blend-mode: normal;isolation: isolate"/>
+  </g>
+</svg>

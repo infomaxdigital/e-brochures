@@ -1,0 +1,35 @@
+[19-Jul-2025 19:15:39 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Bootstrap_Navwalker' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-content/themes/twentyseventeen/header.php:53
+Stack trace:
+#0 /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/template.php(810): require_once()
+#1 /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/template.php(745): load_template('/home/nemizon2/...', true, Array)
+#2 /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/general-template.php(48): locate_template(Array, true, true, Array)
+#3 /home/nemizon2/ebrochures.nemizon2.com.au/wp-content/themes/twentyseventeen/front-page.php(15): get_header()
+#4 /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/template-loader.php(106): include('/home/nemizon2/...')
+#5 /home/nemizon2/ebrochures.nemizon2.com.au/wp-blog-header.php(19): require_once('/home/nemizon2/...')
+#6 /home/nemizon2/ebrochures.nemizon2.com.au/index.php(17): require('/home/nemizon2/...')
+#7 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-content/themes/twentyseventeen/header.php on line 53
+[19-Jul-2025 19:15:43 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Bootstrap_Navwalker' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-content/themes/twentyseventeen/header.php:53
+Stack trace:
+#0 /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/template.php(810): require_once()
+#1 /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/template.php(745): load_template('/home/nemizon2/...', true, Array)
+#2 /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/general-template.php(48): locate_template(Array, true, true, Array)
+#3 /home/nemizon2/ebrochures.nemizon2.com.au/wp-content/themes/twentyseventeen/front-page.php(15): get_header()
+#4 /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/template-loader.php(106): include('/home/nemizon2/...')
+#5 /home/nemizon2/ebrochures.nemizon2.com.au/wp-blog-header.php(19): require_once('/home/nemizon2/...')
+#6 /home/nemizon2/ebrochures.nemizon2.com.au/index.php(17): require('/home/nemizon2/...')
+#7 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-content/themes/twentyseventeen/header.php on line 53
+[19-Jul-2025 19:15:59 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Bootstrap_Navwalker' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-content/themes/twentyseventeen/header.php:53
+Stack trace:
+#0 /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/template.php(810): require_once()
+#1 /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/template.php(745): load_template('/home/nemizon2/...', true, Array)
+#2 /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/general-template.php(48): locate_template(Array, true, true, Array)
+#3 /home/nemizon2/ebrochures.nemizon2.com.au/wp-content/themes/twentyseventeen/front-page.php(15): get_header()
+#4 /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/template-loader.php(106): include('/home/nemizon2/...')
+#5 /home/nemizon2/ebrochures.nemizon2.com.au/wp-blog-header.php(19): require_once('/home/nemizon2/...')
+#6 /home/nemizon2/ebrochures.nemizon2.com.au/index.php(17): require('/home/nemizon2/...')
+#7 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-content/themes/twentyseventeen/header.php on line 53
+[20-Jul-2025 15:18:03 UTC] PHP Parse error:  syntax error, unexpected 'get_field' (T_STRING) in /home/nemizon2/ebrochures.nemizon2.com.au/wp-content/themes/twentyseventeen/templates/compare.php on line 32
+[20-Jul-2025 15:18:04 UTC] PHP Parse error:  syntax error, unexpected 'get_field' (T_STRING) in /home/nemizon2/ebrochures.nemizon2.com.au/wp-content/themes/twentyseventeen/templates/compare.php on line 32

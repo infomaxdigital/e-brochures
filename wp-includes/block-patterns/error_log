@@ -1,0 +1,84 @@
+[03-Dec-2025 03:28:52 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-grid-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-grid-posts.php on line 9
+[03-Dec-2025 03:28:52 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-large-title-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-large-title-posts.php on line 9
+[03-Dec-2025 03:28:52 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/social-links-shared-background-color.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/social-links-shared-background-color.php on line 11
+[03-Dec-2025 03:28:52 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-small-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-small-posts.php on line 9
+[03-Dec-2025 03:28:52 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-offset-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-offset-posts.php on line 9
+[03-Dec-2025 03:28:52 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-standard-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-standard-posts.php on line 9
+[03-Dec-2025 03:28:52 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-medium-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-medium-posts.php on line 9
+[04-Dec-2025 11:29:56 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-grid-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-grid-posts.php on line 9
+[04-Dec-2025 11:29:56 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-standard-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-standard-posts.php on line 9
+[04-Dec-2025 11:29:56 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-small-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-small-posts.php on line 9
+[04-Dec-2025 11:29:56 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/social-links-shared-background-color.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/social-links-shared-background-color.php on line 11
+[04-Dec-2025 11:29:57 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-large-title-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-large-title-posts.php on line 9
+[04-Dec-2025 11:29:57 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-offset-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-offset-posts.php on line 9
+[04-Dec-2025 11:29:57 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-medium-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-medium-posts.php on line 9
+[05-Dec-2025 09:46:35 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-grid-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-grid-posts.php on line 9
+[05-Dec-2025 09:46:36 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-large-title-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-large-title-posts.php on line 9
+[05-Dec-2025 09:46:36 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/social-links-shared-background-color.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/social-links-shared-background-color.php on line 11
+[05-Dec-2025 09:46:36 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-offset-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-offset-posts.php on line 9
+[05-Dec-2025 09:46:36 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-standard-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-standard-posts.php on line 9
+[05-Dec-2025 09:46:36 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-small-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-small-posts.php on line 9
+[05-Dec-2025 09:46:37 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function _x() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-medium-posts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/block-patterns/query-medium-posts.php on line 9

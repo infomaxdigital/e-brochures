@@ -1,0 +1,4 @@
+[21-Sep-2025 10:25:31 Australia/Sydney] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/nemizon2/ebrochures.nemizon2.com.au/wp-content/themes/twentyseventeen/index.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-content/themes/twentyseventeen/index.php on line 18

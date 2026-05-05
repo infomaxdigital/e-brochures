@@ -1,0 +1,61 @@
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+# Block core WordPress files
+Disallow: /wp-includes/
+Disallow: /readme.html
+Disallow: /license.txt
+Disallow: /xmlrpc.php
+Disallow: /wp-config.php
+
+# Block search and internal results
+Disallow: /?s=
+Disallow: /search/
+
+# Block author archives (optional SEO cleanup)
+Disallow: /author/
+
+# Block trackbacks & comments
+Disallow: */trackback/
+Disallow: */comments/
+
+# Block query parameters (optional)
+Disallow: /*?replytocom=
+
+# --------------------------------------------
+# Block Bad Bots / Scrapers
+# --------------------------------------------
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+User-agent: YandexBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: ZoominfoBot
+Disallow: /
+
+Sitemap: https://www.e-brochures.com.au/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK

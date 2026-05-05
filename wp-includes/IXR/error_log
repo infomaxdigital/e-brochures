@@ -1,0 +1,24 @@
+[03-Dec-2025 03:29:07 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'IXR_Client' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/IXR/class-IXR-clientmulticall.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/IXR/class-IXR-clientmulticall.php on line 8
+[03-Dec-2025 03:29:07 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'IXR_Server' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/IXR/class-IXR-introspectionserver.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/IXR/class-IXR-introspectionserver.php on line 9
+[04-Dec-2025 11:29:49 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'IXR_Client' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/IXR/class-IXR-clientmulticall.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/IXR/class-IXR-clientmulticall.php on line 8
+[04-Dec-2025 11:29:50 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'IXR_Server' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/IXR/class-IXR-introspectionserver.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/IXR/class-IXR-introspectionserver.php on line 9
+[05-Dec-2025 09:46:32 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'IXR_Server' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/IXR/class-IXR-introspectionserver.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/IXR/class-IXR-introspectionserver.php on line 9
+[05-Dec-2025 09:46:33 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'IXR_Client' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/IXR/class-IXR-clientmulticall.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/IXR/class-IXR-clientmulticall.php on line 8

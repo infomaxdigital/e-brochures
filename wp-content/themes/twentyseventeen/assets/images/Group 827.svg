@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <g id="Group_827" data-name="Group 827" transform="translate(-257 -4030)">
+    <rect id="Light-Outline_Left_arrow" data-name="Light-Outline/Left arrow" width="60" height="60" transform="translate(257 4030)" fill="rgba(0,0,0,0)"/>
+    <g id="Iconly_Light_Outline_Arrow_Left_2" data-name="Iconly/Light Outline/Arrow   Left 2" transform="translate(257 4030)">
+      <g id="Arrow_Left_2" data-name="Arrow   Left 2">
+        <path id="Stroke_1" data-name="Stroke 1" d="M.549.549A1.875,1.875,0,0,1,2.991.368L3.2.549,19.375,16.722,35.549.549A1.875,1.875,0,0,1,37.991.368l.21.182a1.875,1.875,0,0,1,.182,2.441L38.2,3.2,20.7,20.7a1.875,1.875,0,0,1-2.441.182l-.21-.182L.549,3.2A1.875,1.875,0,0,1,.549.549Z" transform="matrix(0, 1, -1, 0, 40.625, 10.625)"/>
+      </g>
+    </g>
+  </g>
+</svg>

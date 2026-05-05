@@ -1,0 +1,12 @@
+[03-Dec-2025 03:29:16 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Proxy' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/Requests/src/Proxy/Http.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/Requests/src/Proxy/Http.php on line 24
+[04-Dec-2025 11:27:46 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Proxy' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/Requests/src/Proxy/Http.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/Requests/src/Proxy/Http.php on line 24
+[05-Dec-2025 09:44:49 Australia/Sydney] PHP Fatal error:  Uncaught Error: Interface 'WpOrg\Requests\Proxy' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/Requests/src/Proxy/Http.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/Requests/src/Proxy/Http.php on line 24

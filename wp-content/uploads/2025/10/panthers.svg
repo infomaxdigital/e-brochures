@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" viewBox="0 0 67 67" width="67" height="67">
+  <defs>
+    <image width="348" height="221" id="img1"></image>
+  </defs>
+  <style>
+	</style>
+  <use id="Penrith_panthers-1" href="#img1" transform="matrix(.193,0,0,.193,0,12)"></use>
+</svg>

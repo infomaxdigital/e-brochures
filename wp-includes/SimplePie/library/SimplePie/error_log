@@ -1,0 +1,12 @@
+[03-Dec-2025 03:29:48 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'SimplePie' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/library/SimplePie/Core.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/library/SimplePie/Core.php on line 54
+[04-Dec-2025 11:28:38 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'SimplePie' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/library/SimplePie/Core.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/library/SimplePie/Core.php on line 15
+[05-Dec-2025 09:46:05 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'SimplePie' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/library/SimplePie/Core.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/SimplePie/library/SimplePie/Core.php on line 15

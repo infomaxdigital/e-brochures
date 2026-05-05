@@ -1,0 +1,240 @@
+[03-Dec-2025 03:28:50 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-calendar.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-calendar.php on line 17
+[03-Dec-2025 03:28:50 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-block.php on line 17
+[03-Dec-2025 03:28:50 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-meta.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-meta.php on line 19
+[03-Dec-2025 03:28:50 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-categories.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-categories.php on line 17
+[03-Dec-2025 03:28:50 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-archives.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-archives.php on line 17
+[03-Dec-2025 03:28:50 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-search.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-search.php on line 17
+[03-Dec-2025 03:28:50 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-pages.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-pages.php on line 17
+[03-Dec-2025 03:28:51 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-text.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-text.php on line 17
+[03-Dec-2025 03:28:51 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-tag-cloud.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-tag-cloud.php on line 17
+[03-Dec-2025 03:28:51 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget_Media' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-image.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-image.php on line 18
+[03-Dec-2025 03:28:51 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget_Media' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-gallery.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-gallery.php on line 18
+[03-Dec-2025 03:28:51 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-recent-comments.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-recent-comments.php on line 17
+[03-Dec-2025 03:28:51 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget_Media' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-video.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-video.php on line 18
+[03-Dec-2025 03:28:51 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-recent-posts.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-recent-posts.php on line 17
+[03-Dec-2025 03:28:51 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media.php on line 17
+[03-Dec-2025 03:28:51 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-nav-menu-widget.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-nav-menu-widget.php on line 17
+[03-Dec-2025 03:28:51 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-custom-html.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-custom-html.php on line 17
+[03-Dec-2025 03:28:51 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-links.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-links.php on line 17
+[03-Dec-2025 03:28:52 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget_Media' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-audio.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-audio.php on line 18
+[03-Dec-2025 03:28:52 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-rss.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-rss.php on line 17
+[04-Dec-2025 11:30:09 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-calendar.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-calendar.php on line 17
+[04-Dec-2025 11:30:10 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-archives.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-archives.php on line 17
+[04-Dec-2025 11:30:10 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-block.php on line 17
+[04-Dec-2025 11:30:10 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-nav-menu-widget.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-nav-menu-widget.php on line 17
+[04-Dec-2025 11:30:10 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-rss.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-rss.php on line 17
+[04-Dec-2025 11:30:11 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget_Media' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-image.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-image.php on line 18
+[04-Dec-2025 11:30:11 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-meta.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-meta.php on line 19
+[04-Dec-2025 11:30:11 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media.php on line 17
+[04-Dec-2025 11:30:12 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget_Media' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-gallery.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-gallery.php on line 18
+[04-Dec-2025 11:30:12 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget_Media' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-audio.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-audio.php on line 18
+[04-Dec-2025 11:30:12 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-recent-comments.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-recent-comments.php on line 17
+[04-Dec-2025 11:30:13 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-recent-posts.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-recent-posts.php on line 17
+[04-Dec-2025 11:30:13 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-categories.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-categories.php on line 17
+[04-Dec-2025 11:30:13 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget_Media' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-video.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-video.php on line 18
+[04-Dec-2025 11:30:13 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-text.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-text.php on line 17
+[04-Dec-2025 11:30:14 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-links.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-links.php on line 17
+[04-Dec-2025 11:30:14 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-pages.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-pages.php on line 17
+[04-Dec-2025 11:30:14 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-search.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-search.php on line 17
+[04-Dec-2025 11:30:15 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-custom-html.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-custom-html.php on line 17
+[04-Dec-2025 11:30:15 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-tag-cloud.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-tag-cloud.php on line 17
+[05-Dec-2025 09:45:10 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-search.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-search.php on line 17
+[05-Dec-2025 09:45:10 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-calendar.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-calendar.php on line 17
+[05-Dec-2025 09:45:11 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-links.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-links.php on line 17
+[05-Dec-2025 09:45:11 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-nav-menu-widget.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-nav-menu-widget.php on line 17
+[05-Dec-2025 09:45:11 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-categories.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-categories.php on line 17
+[05-Dec-2025 09:45:11 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget_Media' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-video.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-video.php on line 18
+[05-Dec-2025 09:45:11 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-pages.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-pages.php on line 17
+[05-Dec-2025 09:45:11 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget_Media' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-image.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-image.php on line 18
+[05-Dec-2025 09:45:12 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-recent-posts.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-recent-posts.php on line 17
+[05-Dec-2025 09:45:12 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-tag-cloud.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-tag-cloud.php on line 17
+[05-Dec-2025 09:45:12 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-text.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-text.php on line 17
+[05-Dec-2025 09:45:12 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-block.php on line 17
+[05-Dec-2025 09:45:12 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-meta.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-meta.php on line 19
+[05-Dec-2025 09:45:13 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-archives.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-archives.php on line 17
+[05-Dec-2025 09:45:13 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget_Media' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-audio.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-audio.php on line 18
+[05-Dec-2025 09:45:13 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget_Media' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-gallery.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media-gallery.php on line 18
+[05-Dec-2025 09:45:13 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-media.php on line 17
+[05-Dec-2025 09:45:13 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-recent-comments.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-recent-comments.php on line 17
+[05-Dec-2025 09:45:13 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-rss.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-rss.php on line 17
+[05-Dec-2025 09:45:14 Australia/Sydney] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-custom-html.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/nemizon2/ebrochures.nemizon2.com.au/wp-includes/widgets/class-wp-widget-custom-html.php on line 17
