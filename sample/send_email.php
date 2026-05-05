@@ -216,8 +216,8 @@ $customerBodyCustomEmail = "
 // SMTP settings (consider moving credentials to environment variables)
 
 $smtpHost = 'smtp.gmail.com';
-$smtpUser = 'website@mmr.com.au';
-$smtpPass = 'pkntwgvrbogrgwyy';
+$smtpUser = '';
+$smtpPass = '';
 $smtpPort = 587;
 $smtpSecure = PHPMailer::ENCRYPTION_STARTTLS;
 
